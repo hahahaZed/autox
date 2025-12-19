@@ -1,0 +1,12 @@
+{
+  "emeraldwalk.runonsave": {
+    "commands": [
+      {
+        "match": ".*",
+        "cmd": "npm run build",
+        "runningStatusMessage": "Building...",
+        "silent": false
+      }
+    ]
+  }
+}

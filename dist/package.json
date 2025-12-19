@@ -1,0 +1,12 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "license": "ISC",
+  "author": "aiselp <aiselpk@gmail.com>",
+  "dependencies": {
+    "@types/lodash": "^4.17.7",
+    "ts-node": "^10.9.2",
+    "tslib": "^2.6.3"
+  }
+}
